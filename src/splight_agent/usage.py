@@ -1,3 +1,4 @@
+import random
 import shutil
 import time
 from threading import Thread
@@ -49,7 +50,7 @@ class UsageReporter:
             except Exception as e:
                 logger.error(f"Error while reporting usage: {e}")
             finally:
-                time.sleep(60)
+                time.sleep(random.uniform(30, 90))
 
     def start(self):
         """
